@@ -123,19 +123,6 @@ lazy/
     └── lazy-promise.png
 ```
 
-## More AI workflow skills
-
-Small, portable skills for Claude Code, Codex, and any AI assistant.
-
-| Skill | What it does |
-| --- | --- |
-| [Noob](https://github.com/arthurglaizal/noob) | Rewrites the last AI answer in simple, concise language. |
-| [WaitGo](https://github.com/arthurglaizal/wait-go) | Batches your instructions, then executes only when you say go. |
-| [Session Recap](https://github.com/arthurglaizal/session-recap) | Recaps what you did in the current session and what to pick up next. |
-| [Ask Mode](https://github.com/arthurglaizal/ask-mode) | Lets you question your codebase without the assistant changing anything. |
-| [AI Handoff](https://github.com/arthurglaizal/ai-handoff) | Packages the current context so another AI can continue the work. |
-| [FYI](https://github.com/arthurglaizal/fyi) | Gives your assistant context without giving it a task. |
-
 ## Support
 
 If you find my work useful, you can [buy me a coffee](https://ko-fi.com/arturo_ux) ☕️
@@ -143,3 +130,12 @@ If you find my work useful, you can [buy me a coffee](https://ko-fi.com/arturo_u
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<h3 align="center">Liked this one? There's a whole menu.</h3>
+<p align="center">Tiny skills and mods for Claude Code, Codex and any AI chat, by arturo ux.</p>
+
+<a href="https://github.com/arthurglaizal/arturo-ux-ai-skill-mods"><img src="https://raw.githubusercontent.com/arthurglaizal/arturo-ux-ai-skill-mods/main/assets/teaser-mosaic.png" alt="All arturo ux AI skills and mods" width="100%"></a>
+
+<p align="center"><a href="https://github.com/arthurglaizal/arturo-ux-ai-skill-mods"><b>See all the skills and mods →</b></a></p>
